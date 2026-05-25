@@ -1,0 +1,20 @@
+name: mermaid-to-excalidraw
+description: Library to convert Mermaid diagram definitions to Excalidraw format
+status: stable
+phase: building
+audience: personal
+domain:
+- typescript
+- mermaid
+- excalidraw
+last_active: '2026-03-24'
+milestone: ''
+what_works:
+- parseMermaidToExcalidraw() API
+- Flowchart, ERD, State diagram support
+- mermaid@11 support
+- validateMermaid() function
+- Visual test suite (Playwright)
+what_fails: []
+exploring: []
+blockers: []
