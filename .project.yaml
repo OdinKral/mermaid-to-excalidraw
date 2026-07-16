@@ -7,7 +7,7 @@ domain:
 - typescript
 - mermaid
 - excalidraw
-last_active: '2026-03-24'
+last_active: '2026-07-16'
 milestone: ''
 what_works:
 - parseMermaidToExcalidraw() API
@@ -19,3 +19,15 @@ what_fails: []
 exploring: []
 blockers: []
 relations: []
+notes: 'Commission 2026-06-27: READY (E:4/5) — No blocking work remains. All 47 unit
+  tests pass, lint is clean, build succeeds. Ship as-is; the three MINOR open flags'
+ai_readiness:
+  status: done
+  updated: '2026-07-16'
+  agents_md: true
+  state_surface: na
+  cli_state: na
+  mcp: na
+  housekeeping:
+    - Updated last_active to 2026-07-16
+    - Created AGENTS.md (library surface documentation)
