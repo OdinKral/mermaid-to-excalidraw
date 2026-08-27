@@ -33,3 +33,6 @@ CLAUDE.md
 playwright-report
 test-results
 visual-tests/public
+
+package-lock.json
+mermaid-to-excalidraw.md
