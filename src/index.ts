@@ -17,19 +17,19 @@ export interface MermaidConfig {
   };
   /**
    * Theme variables
-   * @default { fontSize: "25px" }
+   * @default { fontSize: "20px" }
    */
   themeVariables?: {
     fontSize?: string;
   };
   /**
    * Maximum number of edges to be rendered.
-   * @default 1000
+   * @default 500
    */
   maxEdges?: number;
   /**
    * Maximum number of characters to be rendered.
-   * @default 1000
+   * @default 50000
    */
   maxTextSize?: number;
 }
@@ -40,7 +40,7 @@ export interface ExcalidrawConfig {
 
 const parseMermaidToExcalidraw = async (
   definition: string,
-  config?: MermaidConfig,
+  config?: MermaidConfig
 ) => {
   const mermaidConfig = config || {};
   const fontSize =

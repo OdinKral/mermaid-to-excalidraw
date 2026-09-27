@@ -7,7 +7,7 @@ domain:
 - typescript
 - mermaid
 - excalidraw
-last_active: '2026-08-27'
+last_active: '2026-09-27'
 milestone: ''
 what_works:
 - parseMermaidToExcalidraw() API

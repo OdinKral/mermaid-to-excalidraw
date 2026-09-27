@@ -341,7 +341,9 @@ const createArrowFromRoutePoints = (
 ) => {
   if (routePoints.length < 2) {
     throw new Error(
-      `Class diagram edge ${primaryEdgePath?.id || "<unknown>"} is missing usable path points`
+      `Class diagram edge ${
+        primaryEdgePath?.id || "<unknown>"
+      } is missing usable path points`
     );
   }
 
@@ -375,7 +377,11 @@ const createPreservedRouteArrowFromEdgePaths = (
   edgePaths: readonly SVGPathElement[],
   opts: NonNullable<Parameters<typeof createArrowSkeletion>[4]>
 ) =>
-  createArrowFromRoutePoints(mergeEdgeRoutePoints(edgePaths), edgePaths[0], opts);
+  createArrowFromRoutePoints(
+    mergeEdgeRoutePoints(edgePaths),
+    edgePaths[0],
+    opts
+  );
 
 // Standard class relations read better in Excalidraw as direct connections.
 // Keep this separate from preserved-route arrows so we can remove/adjust this
@@ -437,7 +443,9 @@ const getSelfRelationTitlePosition = (
   }
 
   const isStart = side === "start";
-  const endpoint = isStart ? routePoints[0] : routePoints[routePoints.length - 1];
+  const endpoint = isStart
+    ? routePoints[0]
+    : routePoints[routePoints.length - 1];
   const adjacentPoint = isStart
     ? routePoints[1]
     : routePoints[routePoints.length - 2];
@@ -941,7 +949,7 @@ const parseRelations = (
             break;
           default:
             x = arrow.startX - offsetX;
-          y = arrow.startY + offsetY;
+            y = arrow.startY + offsetY;
         }
       }
 
@@ -993,7 +1001,7 @@ const parseRelations = (
             break;
           default:
             x = arrow.endX + offsetX;
-          y = arrow.endY - offsetY;
+            y = arrow.endY - offsetY;
         }
       }
 
